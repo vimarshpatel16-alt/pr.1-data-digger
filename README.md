@@ -199,5 +199,6 @@ This project improved my understanding of database management systems and provid
 
 ## **✨ THANK YOU ✨**
 
+video link here-https://drive.google.com/file/d/1GHfDqPaw0DV_J7Et_P7Y2d0Lrg5frmdq/view?usp=sharing
 
-Correct these errors and test the complete SQL script before submitting. A README alone cannot guarantee 10/10, but this format gives your submission a professional structure.
+
